@@ -22,3 +22,6 @@ const auth = firebase.auth();
 
 export { db, auth }; // 내보내기
 ```
+
+로그인 기능 사용을 위한 Firebase SDK<br>
+환경 변수로 key값을 설정
