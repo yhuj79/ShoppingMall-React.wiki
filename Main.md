@@ -19,5 +19,25 @@ react-slick 라이브러리로 캐러셀 구현
 Add To Cart 클릭 시 신발 사이즈를 선택할 수 있는 Modal 실행
 
 선택이 완료되면 dispatch하여 장바구니에 추가됨
+
 ```javascript
+  const [{ basket }, dispatch] = useStateValue();
+  const addNextID = useRef(headID);
+  let size = 0;
+  headID += 1000;
+ 
+  const addToBasket = () => {
+    dispatch({
+      type: "ADD_TO_BASKET",
+      item: {
+        id: (addNextID.current += 1),
+        image: image,
+        category: category,
+        title: title + " [ " + size + " ]",
+        price: price,
+      },
+    });
+    setInfoModalIsOpen(false);
+    setCartModalIsOpen(false);
+  };
 ```
