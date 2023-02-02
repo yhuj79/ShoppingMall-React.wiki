@@ -1,4 +1,4 @@
-<img width="400" alt="header" src="https://user-images.githubusercontent.com/96750543/216281670-d12823f6-ac87-4376-9fbf-b11c9884e2cb.png">
+<img width="700" alt="header" src="https://user-images.githubusercontent.com/96750543/216281670-d12823f6-ac87-4376-9fbf-b11c9884e2cb.png">
 
 ### [Code](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/Header.js)
 
