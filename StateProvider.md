@@ -13,7 +13,7 @@ export const useStateValue = () => useContext(StateContext);
 
 컴포넌트 간 장바구니 데이터를 주고받기 위한 context api
 
-index.js를 감싸 사용
+index.js를 감싸서 사용
 
 ```javascript
 // index.js
