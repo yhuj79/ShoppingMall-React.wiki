@@ -4,15 +4,15 @@
 
 [Page_Main.js](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/Page_Main.js)
 
-### Slide
+### [Slide](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/MainSlide.js)
 
 react-slick 라이브러리로 캐러셀 구현
 
-### Product List
+### [Product List](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/ProductList.js)
 
 여러 개의 MainProduct 컴포넌트로 구성
 
-### Main Product
+### [Main Product](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/MainProduct.js)
 
 상품 정보를 나타내는 컴포넌트<br>
 클릭 시 상품의 상세 정보가 담긴 Modal 실행 (react-modal)<br>
