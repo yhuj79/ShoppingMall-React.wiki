@@ -1,8 +1,8 @@
-<img width="600" alt="home" src="https://raw.githubusercontent.com/yhuj79/ShoppingMall-React/master/thumnail/20230202/1.PNG">
+<img width="600" alt="main" src="https://raw.githubusercontent.com/yhuj79/ShoppingMall-React/master/thumnail/20230202/1.PNG">
 
-### Code
+### [Page_Main](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/Page_Main.js)
 
-[Page_Main.js](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/Page_Main.js)
+쇼핑몰 홈페이지
 
 ### [Slide](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/MainSlide.js)
 
