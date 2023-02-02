@@ -47,4 +47,4 @@ export const getBasketTotal = (basket) =>
 />
 ```
 
-basket에 상품이 존재하지 않을 경우, 결제 창 이동 버튼 비활성화
+Basket에 상품이 존재하지 않을 경우, 결제 창 이동 버튼 비활성화
