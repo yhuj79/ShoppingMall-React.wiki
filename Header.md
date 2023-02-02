@@ -35,7 +35,7 @@ const handleAuthentication = () => {
 
 ### 장바구니 버튼
 
-Context로 저장된 상품을 실시간 표기
+Context로 저장된 상품을 실시간 표기<br>
 클릭 시 "/checkout"으로 이동
 
 ```javascript
