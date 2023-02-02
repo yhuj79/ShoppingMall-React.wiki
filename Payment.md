@@ -10,8 +10,8 @@
 
 #### 배송지 정보
 
-- 연락처 : material-ui-phone-number 라이브러리
-- 수령인, 주소 styled-components로 스타일링 재사용
+- 연락처 : [material-ui-phone-number](https://www.npmjs.com/package/material-ui-phone-number) 라이브러리
+- 수령인, 주소 [styled-components](https://styled-components.com/)로 스타일링 재사용
 
 ```javascript
 const AddressRecipient = styled.input`
@@ -48,5 +48,5 @@ basket의 상품을 map으로 반복 출력
 
 #### 결제
 
-- CardElement : react-stripe-js 라이브러리 사용
+- CardElement : [react-stripe-js](https://stripe.com/docs/stripe-js/react) 라이브러리 사용
 - 약관 동의 체크 시 결제하기 버튼 활성화
