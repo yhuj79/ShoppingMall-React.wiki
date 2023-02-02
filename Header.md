@@ -35,6 +35,9 @@ const handleAuthentication = () => {
 
 ### 장바구니 버튼
 
+Context로 저장된 상품을 실시간 표기
+클릭 시 "/checkout"으로 이동
+
 ```javascript
 <div className="header_optionBasket">
     <ShoppingBasket />
@@ -45,4 +48,7 @@ const handleAuthentication = () => {
 ```
 
 ```javascript
+import { useStateValue } from "./StateProvider";
+
+const [{ basket, user }, dispatch] = useStateValue();
 ```
