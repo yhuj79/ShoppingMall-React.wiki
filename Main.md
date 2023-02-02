@@ -1,0 +1,23 @@
+<img width="600" alt="home" src="https://raw.githubusercontent.com/yhuj79/ShoppingMall-React/master/thumnail/20230202/1.PNG">
+
+### Code
+
+[Page_Main.js](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/Page_Main.js)
+
+### Slide
+
+react-slick 라이브러리로 캐러셀 구현
+
+### Product List
+
+여러 개의 MainProduct 컴포넌트로 구성
+
+### Main Product
+
+상품 정보를 나타내는 컴포넌트<br>
+클릭 시 상품의 상세 정보가 담긴 Modal 실행 (react-modal)<br>
+Add To Cart 클릭 시 신발 사이즈를 선택할 수 있는 Modal 실행
+
+선택이 완료되면 dispatch하여 장바구니에 추가됨
+```javascript
+```
