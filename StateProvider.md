@@ -11,7 +11,7 @@ export const StateProvider = ({ reducer, initialState, children }) => (
 export const useStateValue = () => useContext(StateContext);
 ```
 
-컴포넌트 간 장바구니 데이터를 주고받기 위한 context api
+컴포넌트 간 장바구니 데이터를 주고받기 위한 Context API
 
 index.js를 감싸서 사용
 
