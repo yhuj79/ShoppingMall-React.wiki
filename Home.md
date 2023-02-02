@@ -6,7 +6,7 @@
 
 ### [Slide](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/MainSlide.js)
 
-- 캐러셀 구현 : [react-slick](https://react-slick.neostack.com/) 라이브러리
+캐러셀 구현 : [react-slick](https://react-slick.neostack.com/) 라이브러리
 
 ### [Product List](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/ProductList.js)
 
