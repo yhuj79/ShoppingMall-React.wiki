@@ -20,11 +20,12 @@ export const getBasketTotal = (basket) =>
 ```
 
 ```javascript
-      <CurrencyFormat
-        renderText={(value) => (
-          <>
+// react-currency-format
+<CurrencyFormat
+    renderText={(value) => (
+        <>
             <h3>
-              Item ( {basket.length} )&emsp;&emsp;<span>{value} 원</span>
+                Item ( {basket.length} )&emsp;&emsp;<span>{value} 원</span>
             </h3>
             <CheckBox>
               <input
@@ -37,13 +38,13 @@ export const getBasketTotal = (basket) =>
               />
               &nbsp;주문 내용을 확인하였습니다.
             </CheckBox>
-          </>
-        )}
-        decimalScale={2}
-        value={getBasketTotal(basket)}
-        displayType={"text"}
-        thousandSeparator={true}
-      />
+        </>
+    )}
+    decimalScale={2}
+    value={getBasketTotal(basket)}
+    displayType={"text"}
+    thousandSeparator={true}
+/>
 ```
 
 basket에 상품이 존재하지 않을 경우, 결제 창 이동 버튼 비활성화
