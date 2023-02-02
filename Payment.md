@@ -50,3 +50,4 @@ basket의 상품을 map으로 반복 출력
 
 - CardElement : [react-stripe-js](https://stripe.com/docs/stripe-js/react) 라이브러리 사용
 - 약관 동의 체크 시 결제하기 버튼 활성화
+- 결제하기 클릭 시 웹페이지 전체 초기화
