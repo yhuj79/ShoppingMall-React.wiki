@@ -10,3 +10,13 @@ Context Basket에 담긴 상품을 [CheckoutProduct](https://github.com/yhuj79/S
 user의 email을 받아와 상단에 ~~~'s Shopping Cart로 출력됨
 
 ### [SubTotal](https://github.com/yhuj79/ShoppingMall-React/blob/master/shoppingmall-react/src/SubTotal.js)
+
+상품 금액을 합산하여 표시
+
+```javascript
+// Reducer.js
+export const getBasketTotal = (basket) =>
+  basket?.reduce((amount, item) => item.price + amount, 0);
+```
+
+basket에 상품이 존재하지 않을 경우, 결제 창 이동 버튼 비활성화
